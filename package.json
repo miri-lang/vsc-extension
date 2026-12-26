@@ -1,7 +1,7 @@
 {
     "name": "miri-language",
     "displayName": "Miri Programming Language",
-    "description": "Syntax highlighting and language support for the Miri programming language.",
+    "description": "Syntax highlighting and language support for Miri, a general-purpose compiled language with GPU programming built in.",
     "version": "0.3.0",
     "publisher": "MiriLang",
     "author": "Viacheslav Shynkarenko",
